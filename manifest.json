@@ -1,0 +1,11 @@
+{
+  "id": "waiting-on",
+  "name": "Waiting On",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.7",
+  "description": "Track replies, approvals, and delegated items you are waiting on, count days elapsed, and copy polite one-tap follow-up messages.",
+  "author": "TaigaKoizumi",
+  "authorUrl": "https://github.com/taigakoizumi",
+  "fundingUrl": "https://buymeacoffee.com/taigakoizumi",
+  "isDesktopOnly": false
+}

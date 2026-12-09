@@ -1,0 +1,715 @@
+/* Waiting On — Obsidian theme variable based styles (light/dark, desktop/mobile) */
+
+.waiting-on-modal {
+  width: min(740px, 94vw);
+  max-width: 94vw;
+}
+
+.waiting-on-modal .modal-content {
+  padding-top: 8px;
+}
+
+.waiting-on {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--text-normal);
+  font-size: var(--font-ui-medium, 14px);
+}
+
+.waiting-on button {
+  touch-action: manipulation;
+}
+
+.waiting-on-btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.waiting-on-btn-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* ── Top Bar ──────────────────────────────────────── */
+
+.waiting-on-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.waiting-on-top-left {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.waiting-on-date {
+  font-size: 0.94em;
+  font-weight: 700;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.waiting-on-summary-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.78em;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  font-variant-numeric: tabular-nums;
+}
+
+.waiting-on-summary-pill.is-due {
+  color: var(--color-orange, #e09145);
+  background: color-mix(in srgb, var(--color-orange, #e09145) 14%, transparent);
+  border-color: color-mix(in srgb, var(--color-orange, #e09145) 36%, transparent);
+}
+
+.waiting-on-top-right {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.waiting-on-segment {
+  display: inline-flex;
+  padding: 2px;
+  gap: 2px;
+  border-radius: 8px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.waiting-on button.waiting-on-seg-btn {
+  height: auto;
+  min-height: 27px;
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.82em;
+  font-weight: 550;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.waiting-on button.waiting-on-seg-btn.is-active {
+  background: var(--background-primary);
+  color: var(--text-normal);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.waiting-on button.waiting-on-add-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 11px;
+  border-radius: 8px;
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  box-shadow: none;
+  font-size: 0.84em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.waiting-on button.waiting-on-add-toggle:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.waiting-on button.waiting-on-add-toggle.is-active {
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.waiting-on button.waiting-on-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 8px;
+  background: transparent;
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.waiting-on button.waiting-on-icon-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+/* ── Quick Add / Edit Form ────────────────────────── */
+
+.waiting-on-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 13px 14px;
+  border-radius: 12px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.waiting-on-form-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.waiting-on-form-title {
+  font-size: 0.86em;
+  font-weight: 700;
+  color: var(--text-normal);
+}
+
+.waiting-on-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 10px;
+}
+
+.waiting-on-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.waiting-on-field label,
+.waiting-on-date-group label {
+  font-size: 0.78em;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.waiting-on-field input,
+.waiting-on-date-controls input[type='date'] {
+  width: 100%;
+  min-height: 34px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-normal);
+  font-size: 0.9em;
+}
+
+.waiting-on-form-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.waiting-on-date-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.waiting-on-date-controls {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.waiting-on-date-controls input[type='date'] {
+  width: auto;
+  min-width: 142px;
+}
+
+.waiting-on button.waiting-on-preset-btn {
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 7px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.8em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.waiting-on button.waiting-on-preset-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.waiting-on-source-preview {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8em;
+  color: var(--text-muted);
+}
+
+.waiting-on button.waiting-on-link-clear {
+  height: auto;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: transparent;
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.9em;
+  cursor: pointer;
+}
+
+.waiting-on-form-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.waiting-on button.waiting-on-btn-ghost {
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 8px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-normal);
+  font-size: 0.86em;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.waiting-on button.waiting-on-btn-submit {
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 8px;
+  font-size: 0.86em;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+/* ── Tabs & People Filter ─────────────────────────── */
+
+.waiting-on-tabs-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.waiting-on button.waiting-on-undo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 7px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.82em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.waiting-on button.waiting-on-undo-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.waiting-on-people-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.waiting-on-people-chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 6px;
+  padding-bottom: 2px;
+  max-width: 100%;
+}
+
+.waiting-on button.waiting-on-chip {
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.8em;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.waiting-on button.waiting-on-chip.is-active {
+  background: color-mix(in srgb, var(--interactive-accent) 18%, var(--background-primary));
+  border-color: color-mix(in srgb, var(--interactive-accent) 52%, transparent);
+  color: var(--text-normal);
+}
+
+.waiting-on button.waiting-on-batch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--interactive-accent) 16%, var(--background-primary));
+  border: 1px solid color-mix(in srgb, var(--interactive-accent) 46%, transparent);
+  box-shadow: none;
+  color: var(--text-normal);
+  font-size: 0.8em;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+/* ── Cards ────────────────────────────────────────── */
+
+.waiting-on-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 58vh;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.waiting-on-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 13px 14px;
+  border-radius: 12px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.waiting-on-card.is-overdue {
+  border-color: color-mix(in srgb, var(--color-red, #e5534b) 42%, var(--background-modifier-border));
+}
+
+.waiting-on-card.is-due-today {
+  border-color: color-mix(in srgb, var(--color-orange, #e09145) 42%, var(--background-modifier-border));
+}
+
+.waiting-on-card.is-resolved {
+  opacity: 0.82;
+}
+
+.waiting-on-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.waiting-on-card-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.waiting-on-person-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.8em;
+  font-weight: 700;
+  background: color-mix(in srgb, var(--interactive-accent) 18%, transparent);
+  color: var(--text-accent);
+}
+
+.waiting-on-person-badge.is-unassigned {
+  background: var(--background-primary);
+  color: var(--text-muted);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.waiting-on-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.78em;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.waiting-on-status-badge.is-overdue {
+  color: var(--color-red, #e5534b);
+  background: color-mix(in srgb, var(--color-red, #e5534b) 16%, transparent);
+}
+
+.waiting-on-status-badge.is-due-today {
+  color: var(--color-orange, #e09145);
+  background: color-mix(in srgb, var(--color-orange, #e09145) 16%, transparent);
+}
+
+.waiting-on-status-badge.is-upcoming,
+.waiting-on-status-badge.is-no-date {
+  color: var(--text-muted);
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.waiting-on-meta-pill {
+  font-size: 0.78em;
+  font-weight: 550;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.waiting-on-meta-pill.is-nudge {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.waiting-on-card-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.waiting-on button.waiting-on-mini-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-faint);
+  cursor: pointer;
+}
+
+.waiting-on button.waiting-on-mini-icon-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.waiting-on button.waiting-on-mini-icon-btn.is-danger:hover {
+  color: var(--color-red, #e5534b);
+}
+
+.waiting-on-card-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.waiting-on-card-title {
+  font-size: 1.02em;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-normal);
+  word-break: break-word;
+}
+
+.waiting-on-card.is-resolved .waiting-on-card-title {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.waiting-on-inline-link {
+  color: var(--text-accent);
+  text-decoration: none;
+}
+
+.waiting-on-inline-link:hover {
+  text-decoration: underline;
+}
+
+.waiting-on button.waiting-on-source-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.78em;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.waiting-on button.waiting-on-source-chip:hover {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+}
+
+/* ── Card Action Buttons ──────────────────────────── */
+
+.waiting-on-card-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.waiting-on button.waiting-on-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 11px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  box-shadow: none;
+  color: var(--text-normal);
+  font-size: 0.82em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.waiting-on button.waiting-on-action-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.waiting-on button.waiting-on-action-btn.is-copy {
+  background: color-mix(in srgb, var(--interactive-accent) 16%, var(--background-primary));
+  border-color: color-mix(in srgb, var(--interactive-accent) 46%, transparent);
+  color: var(--text-normal);
+}
+
+.waiting-on button.waiting-on-action-btn.is-copy:hover {
+  background: color-mix(in srgb, var(--interactive-accent) 26%, var(--background-primary));
+}
+
+.waiting-on button.waiting-on-action-btn.is-done {
+  background: color-mix(in srgb, var(--color-green, #3fb950) 15%, var(--background-primary));
+  border-color: color-mix(in srgb, var(--color-green, #3fb950) 42%, transparent);
+  color: var(--text-normal);
+}
+
+.waiting-on button.waiting-on-action-btn.is-done:hover {
+  background: color-mix(in srgb, var(--color-green, #3fb950) 24%, var(--background-primary));
+}
+
+/* ── Empty State ──────────────────────────────────── */
+
+.waiting-on-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 28px 18px;
+  border-radius: 12px;
+  background: var(--background-secondary);
+  border: 1px dashed var(--background-modifier-border);
+}
+
+.waiting-on-empty-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--background-primary);
+  color: var(--text-muted);
+}
+
+.waiting-on-empty-title {
+  font-size: 0.98em;
+  font-weight: 700;
+  color: var(--text-normal);
+}
+
+.waiting-on-empty-desc {
+  max-width: 420px;
+  font-size: 0.86em;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ── Status Bar ───────────────────────────────────── */
+
+.waiting-on-status-bar {
+  display: none;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.waiting-on-status-bar.is-visible {
+  display: inline-flex;
+}
+
+.waiting-on-status-bar.is-due {
+  color: var(--color-orange, #e09145);
+  font-weight: 600;
+}
+
+.waiting-on-sb-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.waiting-on-sb-icon svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* ── Mobile Responsive ────────────────────────────── */
+
+@media (max-width: 600px) {
+  .waiting-on-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .waiting-on-card-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .waiting-on button.waiting-on-action-btn {
+    min-height: 36px;
+  }
+}
